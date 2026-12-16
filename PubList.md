@@ -125,7 +125,7 @@ The video game industry has experienced a wave of disruption as consumers rapidl
 <br>
 
 <div class="paper-status">
-  -- Under Review at <strong>Management Science</strong>
+  -- Reject and Resubmit at <strong>Management Science</strong>
 </div>
 
 <details>
